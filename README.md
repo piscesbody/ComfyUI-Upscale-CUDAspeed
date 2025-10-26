@@ -26,7 +26,7 @@
 
 ```bash
 cd ComfyUI/custom_nodes
-git clone https://github.com/your-username/ComfyUI-Upscale-CUDAspeed.git
+git clone https://github.com/piscesbody/ComfyUI-Upscale-CUDAspeed.git
 ```
 
 2. 安装依赖：
